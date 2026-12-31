@@ -19,6 +19,12 @@ This model can help educators, counsellors, and students themselves **identify r
 
 ---
 
+![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.0%2B-orange)
+![Flask](https://img.shields.io/badge/Flask-2.0%2B-lightgrey)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.90%2B-green)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.0%2B-red)
+
 ## 📊 Dataset
 
 - **Source:** [Student Social Media and Mental Health Impact — Kaggle](https://www.kaggle.com/datasets/shivasingh4945/student-social-media-and-mental-health-impact)

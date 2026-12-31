@@ -1,9 +1,13 @@
 import joblib
 import numpy as np
 import pandas as pd
+from pathlib  import Path
+BASE_DIR=Path(__file__).resolve().parent.parent
+model_path= BASE_DIR /"models"/ "random_forest.pkl"
 mode=None
+print(model_path)
 try:
-    with open('../models/random_forest.pkl','rb') as f:
+    with open(model_path,'rb') as f:
         model=joblib.load(f)
         model_version='1.0.0'
         print("model loaded")
