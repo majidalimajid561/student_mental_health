@@ -4,7 +4,7 @@
    animated Mental Health Score gauge on the right-hand panel.
    ============================================================ */
 
-const API_URL = 'http://127.0.0.1:8000/predict';
+const API_URL = 'https://student-mental-health-theta.vercel.app/predict';
 const ARC_LENGTH = 314; // length of the semicircle path used in the gauge
 
 const form = document.getElementById('checkinForm');

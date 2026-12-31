@@ -5,9 +5,8 @@ from fastapi.middleware.cors import  CORSMiddleware
 
 app=FastAPI()
 
-
 app.add_middleware(CORSMiddleware,
-                   allow_origins=['*'],
+                   allow_origins=["https://studentmentalhealth-frontend-mocha.vercel.app"],
                    allow_methods=['*'],
                    allow_headers=['*'])
 @app.get('/')
